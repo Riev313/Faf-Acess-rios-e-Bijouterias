@@ -1,0 +1,299 @@
+@import url('https://fonts.googleapis.com/css2?family=Markazi+Text:wght@400..700&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.cartprofile{
+    position: absolute;
+    right: 5px;
+    display: flex;
+    gap: 5px;
+    justify-content: flex-end;
+    align-items: flex-end;
+    height: 50px;
+}
+.cartprofile img{
+    width: 35px;
+    height: auto;
+}
+.cartprofile button{
+    background-color: #19717c;
+    border: none;
+    cursor: pointer;
+}
+.cartprofile button:hover {
+    background-color: #d1bca11e;
+    color: white;
+    border-radius: 5px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+.produto img{
+    width: 100%;         /* ocupa toda a largura do card */
+    height: 250px;       /* mesma altura para todas */
+    object-fit: cover;   /* corta e preenche sem distorcer */
+}
+.botoes {
+    display: flex;             /* coloca lado a lado */
+    gap: 5px;                 /* espaço entre os botões */
+    justify-content: center;   /* centraliza */
+    margin-top: 10px;
+}
+.botoes button{
+    padding: 8px 10px;
+    border: 2px ridge #19717c;
+    background: #19717c;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    cursor: pointer;
+}
+.botoes a{
+    padding: 8px 10px;
+    border: 2px ridge #19717c;
+    background: #19717c;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    cursor: pointer;
+}
+.produtos-container {
+    height: 100%; /* garante altura igual se estiver dentro de grid/flex */
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap; /* permite quebrar linha */
+    gap: 20px; /* espaço entre os produtos */
+}
+.produtos{
+    border-radius: 10px;
+    width: 250px;
+
+}
+.produto {
+    margin-top: 20px;  
+    flex: 1 1 200px; /* cada produto ocupa pelo menos 200px e vai se ajustando */
+    max-width: 290px; /* largura máxima de cada produto */
+    border-radius: 10px;
+    background: white; 
+    border: 0px ridge #19717c;
+    padding: 10px;
+    text-align: center;
+}
+.produto:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 10px #19717c;
+    transition: all 0.2s ease;
+}
+.produto p{
+    font-size: 1.6rem ;
+
+}
+#nomeproduto{
+    font-size: 1.3rem;
+}
+#logo{
+    display: block;
+    padding-top: 0.5em;
+    margin: 0 auto;
+    height: auto;
+
+}
+#logobotao {
+    display: inline-block;  /* ocupa só o tamanho do conteúdo */
+    text-align: center;     /* se estiver dentro de um container centralizado */
+}
+body {
+    font-family: "Markazi Text", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: whitesmoke;
+}
+header {
+    padding: 0rem;
+    text-align: center;
+    background-color: #19717c;
+    color: black;
+    font-size: 1.5rem;
+}
+.menu {
+    flex-wrap: wrap;
+    list-style: none;          /* remove bolinhas */
+    display: flex;             /* deixa em linha */
+    justify-content: center;   /* centraliza horizontal */
+    gap: 4rem;                 /* espaçamento entre links */
+    padding: 0;
+    margin: 0;
+    font-weight: 5000;
+}
+.menu li a {
+    text-decoration: none;
+    padding: 4px 1px;
+    border-radius: 1px;
+}
+.menu li a:hover {
+    background-color: #d1bca11e;
+    color: white;
+    border-radius: 10px;
+    transform: scale(3);
+    box-shadow: 0 4px 10px #19717c;
+    transition: all 0.6s ease;
+
+}
+nav {  
+    font-size: 1.4rem;
+    background-color: #4ed1df3b;
+    padding: 4px;
+    border-top: 10px double #4ed1df63;
+    border-bottom: 10px double #4ed1df63;
+    border-radius: 3px;
+    margin: 0 auto;
+}
+h3{
+    font-size: 1.5rem;
+}
+main {
+    padding-left: 10px;
+    padding-bottom: 200px;
+}
+img {
+    width: 15rem;
+}
+a {
+    color: black;
+    text-decoration: none;
+}
+a:visited {
+    color: black;
+}
+.pesquisabox {
+    justify-content: center;
+    display: flex;
+    width: 50%;
+    margin: 0 auto;
+    margin-bottom: 5px;
+}
+.pesquisabox input {
+    padding: 8px 12px;
+    border: 2px solid #ccc;
+    border-radius: 8px 0 0 8px; /* arredonda só o lado esquerdo */
+    outline: none;
+    font-size: 14px;
+    flex: 1; /* faz o input ocupar o máximo de espaço possível */
+}
+.pesquisabox input:focus {
+    border-color: #4ed1df63; /* muda a cor ao focar */
+}
+.pesquisabox button {
+    padding: 8px 16px;
+    border: 2px solid #4ed1df63;
+    background: #4ed1df3b;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    border-radius: 0 8px 8px 0; /* arredonda só o lado direito */
+    cursor: pointer;
+    transition: box-shadow 0.3s;
+}
+.pesquisabox button:hover {
+    background-color: #d1bca11e;
+    color: white;
+}
+footer{
+    text-align: center;
+    background-color: #19717c;
+    font-size: 1.3rem;
+    padding: 0.5rem;
+    border-top: 10px double #4ed1df63;
+    border-bottom: 10px double #4ed1df63;
+    border-radius: 3px;
+}
+.menu2 li{
+    list-style: none;
+}
+.menu2 li a {
+    text-decoration: none;
+    padding: 1px 1px;
+    border-radius: 1px;
+}
+.menu2 li a:hover {
+    background-color: #d1bca11e;
+    color: white;
+    border-radius: 10px;
+    transform: scale(0);
+    box-shadow: 0 4px 10px #19717c;
+    transition: all 0.6s ease;
+}
+.online{
+    font-size: 1.3rem;
+}
+.online img{
+    height: auto;
+    width: 40px;
+}
+.online p{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.online a:hover{
+    color: #19717c;
+    transform: scale(1.02);
+}
+.fisica{
+    padding-bottom: 50px;
+    padding-top: 50px;
+    font-size: 1.3rem;
+}
+.sobre{
+    font-size: 1.3rem;
+    padding-left: 20px;
+    padding-top: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.sobre h1{
+    color: #0b4d52;
+    margin: 0 auto;
+    display: inline-block;
+    position: relative;
+}
+.sobre p{
+    font-size: 1.4rem;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+.sobre div{
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 10px;
+    border-style:double;
+    border-radius: 10px;
+    border-color: #19717c;
+    background-color: #19707c44;
+}
+.depoimento{
+    display: inline-block;
+    width: 300px;
+    max-width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 5px solid #0b4d5260;
+    background-color: whitesmoke;   
+}
+
+.depoimento img{
+    height: auto;
+    width: 100%;         /* ocupa toda a largura do card */
+    height: 250px;       /* mesma altura para todas */
+    object-fit:scale-down;   /* corta e preenche sem distorcer */
+}
+.depoimento:hover{
+    transform: scale(1.01);
+    box-shadow: 0 4px 10px #19717c;
+    transition: all 0.2s ease;
+}
